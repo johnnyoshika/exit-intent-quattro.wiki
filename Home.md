@@ -19,3 +19,7 @@ Now the package can be imported into another project like this:
 ```
 import exitIntent from 'exit-intent-quattro';
 ```
+
+## Publish to npm
+
+Use macOS or WSL on Windows, as Windows proper doesn't support `cp` command in `postbuild` script.
