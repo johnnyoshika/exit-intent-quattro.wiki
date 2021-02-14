@@ -1,4 +1,4 @@
-# Test Package Locally
+## Test Package Locally
 
 To test this package locally, use `npm link` which creates a symlink from the global npm package repository to the local project folder:
 
