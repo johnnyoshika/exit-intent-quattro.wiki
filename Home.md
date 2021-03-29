@@ -20,6 +20,14 @@ Now the package can be imported into another project like this:
 import exitIntent from 'exit-intent-quattro';
 ```
 
+Note: This doesn't always work with `npm link` as a result of the following error:
+
+```
+Module not found: Can't resolve 'exit-intent-quattro' in 'C:\Users\Johnny\Downloads\exit-intent-demo\src'
+```
+
+In such an instance, copy the contents of this project into the test project's `node_modules`.
+
 Check:
 
 ```
