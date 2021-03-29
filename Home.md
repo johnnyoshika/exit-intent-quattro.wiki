@@ -19,3 +19,15 @@ Now the package can be imported into another project like this:
 ```
 import exitIntent from 'exit-intent-quattro';
 ```
+
+Check:
+
+```
+npm list -g --depth=0
+```
+
+Remove link:
+
+```
+npm uninstall -g exit-intent-quattro 
+```
