@@ -1,0 +1,1 @@
+Disable prettier before working on this repo, as it constantly fights with rollup's auto-formatting on every save.
